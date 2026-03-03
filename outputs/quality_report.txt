@@ -1,0 +1,44 @@
+======================================================================
+RAPPORT DE QUALITÉ DES DONNÉES - SMARTFARM
+======================================================================
+
+Généré le: 2026-03-03 16:20:00
+Durée du pipeline: 0.07 secondes
+
+1. RÉSUMÉ DES DONNÉES
+----------------------------------------
+Nombre de lignes: 37
+Nombre de colonnes: 12
+Colonnes: request_id, sensor_id, site_id, timestamp, temperature, humidity, pm25, pm10, ozone, no2 et 2 autres
+
+2. PROBLÈMES DÉTECTÉS
+----------------------------------------
+Aucun problème majeur détecté
+
+3. VALEURS MANQUANTES
+----------------------------------------
+Aucune valeur manquante détectée
+
+4. OUTLIERS DÉTECTÉS
+----------------------------------------
+Aucun outlier détecté
+
+5. NOTES ET OBSERVATIONS
+----------------------------------------
+1. Lignes chargées: 37
+2. Colonnes: ['request_id', 'sensor_id', 'site_id', 'timestamp', 'temperature', 'humidity', 'pm25', 'pm10', 'ozone', 'no2', 'irrigation_status', 'battery_level']
+3. Types: {'request_id': 'object', 'sensor_id': 'object', 'site_id': 'object', 'timestamp': 'object', 'temperature': 'float64', 'humidity': 'float64', 'pm25': 'float64', 'pm10': 'float64', 'ozone': 'float64', 'no2': 'float64', 'irrigation_status': 'object', 'battery_level': 'float64'}
+4. temperature - min: 10.10, max: 34.70, mean: 22.32
+5. humidity - min: 30.00, max: 88.00, mean: 59.69
+6. pm25 - min: 1.20, max: 47.40, mean: 23.14
+7. pm10 - min: 6.10, max: 99.20, mean: 53.78
+8. ozone - min: 0.00, max: 0.10, mean: 0.06
+
+6. RECOMMANDATIONS
+----------------------------------------
+• Surveiller régulièrement la qualité des données
+• Mettre à jour les seuils de validation si nécessaire
+
+======================================================================
+FIN DU RAPPORT
+======================================================================

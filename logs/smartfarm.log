@@ -1,0 +1,89 @@
+2026-03-03 16:19:53,267 - __main__ - INFO - ✅ Répertoires créés
+2026-03-03 16:19:53,267 - __main__ - INFO - ============================================================
+2026-03-03 16:19:53,267 - __main__ - INFO - 🌾 SMARTFARM IoT - PLATEFORME D'INGESTION
+2026-03-03 16:19:53,268 - __main__ - INFO - ============================================================
+2026-03-03 16:19:53,268 - __main__ - INFO - 📌 Mode: full
+2026-03-03 16:19:53,268 - __main__ - INFO - 🌐 Hôte: localhost, Port: 9999
+2026-03-03 16:19:53,269 - __main__ - INFO - 📨 Messages: 30
+2026-03-03 16:19:53,269 - __main__ - INFO - ============================================================
+2026-03-03 16:19:53,274 - __main__ - INFO - 🎬 Démarrage en mode COMPLET (serveur + client + ETL)
+2026-03-03 16:19:53,275 - __main__ - INFO - ⏳ Attente du démarrage du serveur...
+2026-03-03 16:19:53,276 - __main__ - INFO - 🚀 Serveur démarré sur localhost:9999
+2026-03-03 16:19:53,279 - src.server.tcp_server - INFO - Serveur démarré sur localhost:9999
+2026-03-03 16:19:55,297 - src.client.iot_client - INFO - Client client-456699eb connecté à localhost:9999
+2026-03-03 16:19:55,298 - __main__ - INFO - 📡 Client connecté, envoi de 30 messages...
+2026-03-03 16:19:55,303 - src.client.iot_client - INFO - Mesure 53f30e55-c7ac-4c5b-8f62-bfcbabc8b741 envoyée avec succès (tentative 1)
+2026-03-03 16:19:55,305 - __main__ - WARNING - ⚠️ Message 1/30 rejeté: ['Humidité hors bornes: -10.0']
+2026-03-03 16:19:55,409 - src.client.iot_client - INFO - Mesure e07a17b4-759f-4d7d-997a-f079c54dac53 envoyée avec succès (tentative 1)
+2026-03-03 16:19:55,518 - src.client.iot_client - INFO - Mesure c8d1adb2-74a7-49f4-a5a0-bc91bc61207f envoyée avec succès (tentative 1)
+2026-03-03 16:19:55,622 - src.client.iot_client - INFO - Mesure 8c1e4ead-e8e6-4445-a5c9-2f4088189a22 envoyée avec succès (tentative 1)
+2026-03-03 16:19:55,623 - __main__ - WARNING - ⚠️ Message 4/30 rejeté: ['Format de timestamp invalide']
+2026-03-03 16:19:55,727 - src.client.iot_client - INFO - Mesure 240540f0-952e-4360-a2b3-238f8dee27f9 envoyée avec succès (tentative 1)
+2026-03-03 16:19:55,832 - src.client.iot_client - INFO - Mesure 9dba66d1-7b4a-4541-a9ea-8bdff68b77f1 envoyée avec succès (tentative 1)
+2026-03-03 16:19:55,937 - src.client.iot_client - INFO - Mesure 4d925cc4-46ce-45a9-9b30-afce2d4f5768 envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,041 - src.client.iot_client - INFO - Mesure 48fb894b-7ebd-4518-86ba-9f4c672b8905 envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,041 - __main__ - WARNING - ⚠️ Message 8/30 rejeté: ['Champ obligatoire manquant: sensor_id']
+2026-03-03 16:19:56,147 - src.client.iot_client - INFO - Mesure ac8cc561-923a-42d2-92c8-20dcde53050d envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,254 - src.client.iot_client - INFO - Mesure 6290cadc-0377-4acc-88b4-b1c681284474 envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,359 - src.client.iot_client - INFO - Mesure 2a76f39f-c1d2-4e8e-9162-167ab894718e envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,360 - __main__ - INFO - ✅ Message 11/30 accepté
+2026-03-03 16:19:56,464 - src.client.iot_client - INFO - Mesure da3c3e1b-3166-4806-94d5-e7ab103371dc envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,570 - src.client.iot_client - INFO - Mesure ed918776-9869-449b-ac9a-e9fbc9c37ced envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,672 - src.client.iot_client - INFO - Mesure ecf32d55-3b3b-4e14-8aba-f52bd5bf6a87 envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,673 - __main__ - WARNING - ⚠️ Message 14/30 rejeté: ['Humidité hors bornes: -10.0']
+2026-03-03 16:19:56,776 - src.client.iot_client - INFO - Mesure f0de025c-f813-4310-821e-b69ad76d50b4 envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,879 - src.client.iot_client - INFO - Mesure ebbe5636-9724-408e-acc7-c6391b731e3b envoyée avec succès (tentative 1)
+2026-03-03 16:19:56,880 - __main__ - WARNING - ⚠️ Message 16/30 rejeté: ['Champ obligatoire manquant: sensor_id']
+2026-03-03 16:19:56,985 - src.client.iot_client - INFO - Mesure 6723f39b-832f-4b10-85d1-7f3aec4744cd envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,091 - src.client.iot_client - INFO - Mesure 46d3bfa9-4ab0-41b3-847c-dec435291c4d envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,197 - src.client.iot_client - INFO - Mesure 33e6eedb-3c22-41f2-9a4d-041f1658ba24 envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,198 - __main__ - WARNING - ⚠️ Message 19/30 rejeté: ['Humidité hors bornes: 150.0']
+2026-03-03 16:19:57,302 - src.client.iot_client - INFO - Mesure f3544a06-8a98-42ce-a2db-19597d50e6c9 envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,407 - src.client.iot_client - INFO - Mesure 04706b03-304a-4173-96ef-72e09b2f4cc4 envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,409 - __main__ - WARNING - ⚠️ Message 21/30 rejeté: ['Format de timestamp invalide']
+2026-03-03 16:19:57,513 - src.client.iot_client - INFO - Mesure 74683caa-9ecd-440a-b948-624bf2f5e295 envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,514 - __main__ - WARNING - ⚠️ Message 22/30 rejeté: ['Humidité hors bornes: -10.0']
+2026-03-03 16:19:57,620 - src.client.iot_client - INFO - Mesure e4a3d128-fa13-4924-89fc-1368b176f3a0 envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,724 - src.client.iot_client - INFO - Mesure bb292f68-2dab-4981-b1b4-4e518efa09a8 envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,831 - src.client.iot_client - INFO - Mesure 04f624b9-6a6e-4441-8c9e-d2a339026575 envoyée avec succès (tentative 1)
+2026-03-03 16:19:57,937 - src.client.iot_client - INFO - Mesure 0af1991d-3280-40ce-a9a7-19fd146fc2a4 envoyée avec succès (tentative 1)
+2026-03-03 16:19:58,042 - src.client.iot_client - INFO - Mesure fbe35156-db1b-43e4-be37-fce529090932 envoyée avec succès (tentative 1)
+2026-03-03 16:19:58,148 - src.client.iot_client - INFO - Mesure 2ea58097-f542-4da9-aae4-7bc1582e0b78 envoyée avec succès (tentative 1)
+2026-03-03 16:19:58,254 - src.client.iot_client - INFO - Mesure fefb8d1d-0b53-4204-a1d8-2acad782dd88 envoyée avec succès (tentative 1)
+2026-03-03 16:19:58,255 - __main__ - WARNING - ⚠️ Message 29/30 rejeté: ['Humidité hors bornes: 150.0']
+2026-03-03 16:19:58,360 - src.client.iot_client - INFO - Mesure e8cd8e88-0126-4640-a013-c8f61f66006a envoyée avec succès (tentative 1)
+2026-03-03 16:19:58,462 - __main__ - INFO - ==================================================
+2026-03-03 16:19:58,463 - __main__ - INFO - 📊 RÉSUMÉ DU CLIENT
+2026-03-03 16:19:58,464 - __main__ - INFO - ==================================================
+2026-03-03 16:19:58,465 - __main__ - INFO - 📨 Total messages: 30
+2026-03-03 16:19:58,466 - __main__ - INFO - ✅ Acceptés: 21
+2026-03-03 16:19:58,467 - __main__ - INFO - ❌ Rejetés: 9
+2026-03-03 16:19:58,468 - __main__ - INFO - 📈 Taux d'acceptation: 70.0%
+2026-03-03 16:19:58,468 - __main__ - INFO - 📋 Raisons de rejet:
+2026-03-03 16:19:58,469 - __main__ - INFO -    • Humidité hors bornes: -10.0: 3
+2026-03-03 16:19:58,470 - __main__ - INFO -    • Format de timestamp invalide: 2
+2026-03-03 16:19:58,471 - __main__ - INFO -    • Champ obligatoire manquant: sensor_id: 2
+2026-03-03 16:19:58,471 - __main__ - INFO -    • Humidité hors bornes: 150.0: 2
+2026-03-03 16:19:58,472 - __main__ - INFO - ==================================================
+2026-03-03 16:19:58,473 - __main__ - INFO - 🔌 Client déconnecté
+2026-03-03 16:19:58,473 - __main__ - INFO - ⏳ Attente de la fin du traitement...
+2026-03-03 16:20:00,474 - __main__ - INFO - 🔄 Démarrage du pipeline ETL
+2026-03-03 16:20:00,475 - __main__ - INFO - 📁 Fichier d'entrée: data\accepted_measurements.jsonl (10809 octets)
+2026-03-03 16:20:00,477 - src.etl.pipeline - INFO - Démarrage du pipeline ETL
+2026-03-03 16:20:00,477 - src.etl.pipeline - INFO - Chargement des données depuis data\accepted_measurements.jsonl
+2026-03-03 16:20:00,497 - src.etl.pipeline - INFO - Données chargées: 37 lignes
+2026-03-03 16:20:00,498 - src.etl.quality_reporter - INFO - Quality Reporter démarré
+2026-03-03 16:20:00,534 - src.etl.pipeline - INFO - Début du nettoyage
+2026-03-03 16:20:00,548 - src.etl.pipeline - INFO - Nettoyage terminé. Lignes: 37 -> 37
+2026-03-03 16:20:00,548 - src.etl.pipeline - INFO - Détection des outliers
+2026-03-03 16:20:00,558 - src.etl.pipeline - INFO - Données nettoyées sauvegardées: outputs\data_cleaned.csv
+2026-03-03 16:20:00,558 - src.etl.pipeline - INFO - Création des features dérivées
+2026-03-03 16:20:00,567 - src.etl.pipeline - INFO - Features créées: {'hour', 'day_period', 'no2_normalized', 'battery_status', 'pm10_normalized', 'air_quality_index', 'irrigation_status', 'pm25_normalized', 'battery_level', 'ozone_normalized', 'humidex', 'temperature_f'}
+2026-03-03 16:20:00,570 - src.etl.pipeline - INFO - Données avec features sauvegardées: outputs\data_with_features.csv
+2026-03-03 16:20:00,571 - src.etl.quality_reporter - INFO - Rapport qualité généré: outputs\quality_report.txt
+2026-03-03 16:20:00,571 - __main__ - INFO - ✅ Pipeline ETL terminé en 0.09 secondes
+2026-03-03 16:20:00,571 - __main__ - INFO - 📊 Lignes nettoyées: 37
+2026-03-03 16:20:00,571 - __main__ - INFO - 📊 Colonnes finales: 22
+2026-03-03 16:20:00,573 - __main__ - INFO - ✨ Nouvelles features: hour, day_period, no2_normalized, battery_status, pm10_normalized, air_quality_index, pm25_normalized, ozone_normalized, humidex, temperature_f
+2026-03-03 16:20:00,574 - __main__ - INFO - 🎉 Mode COMPLET terminé avec succès!
+2026-03-03 16:20:00,574 - __main__ - INFO - 📋 Logs disponibles: logs\smartfarm.log
